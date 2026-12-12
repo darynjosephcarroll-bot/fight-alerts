@@ -33,9 +33,8 @@ from zoneinfo import ZoneInfo
 
 API = "https://en.wikipedia.org/w/api.php"
 WIKI = "https://en.wikipedia.org/wiki/"
-# TODO: replace OWNER with the GitHub account once the repo exists.
 USER_AGENT = ("fight-alerts/0.1 (personal fight-schedule app; "
-              "https://github.com/OWNER/fight-alerts) python-urllib")
+              "https://github.com/darynjosephcarroll-bot/fight-alerts) python-urllib")
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.path.join(HERE, ".cache")
 OUT = os.path.join(HERE, "events.json")
