@@ -35,7 +35,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SENT_FILE = os.path.join(HERE, "sent.json")
 APP_URL = "https://darynjosephcarroll-bot.github.io/fight-alerts/"
 # Apple's push service requires a contact (mailto: or https:) in the VAPID claims.
-VAPID_SUB = "https://github.com/darynjosephcarroll-bot/fight-alerts"
+VAPID_SUB = "https://darynjosephcarroll-bot.github.io"  # bare host only (py_vapid rule)
 
 ALERTS = [
     # kind, how long before start it becomes due, until when it is still worth sending
