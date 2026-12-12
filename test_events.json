@@ -1,15 +1,4 @@
 {
  "_note": "Hand-added cards the reminder Action also alerts for (not shown in the app). Used for testing.",
- "events": [
-  {
-   "id": "test-20261212-2120",
-   "name": "TEST: Fake Fight Night",
-   "promotion": "UFC",
-   "date": "2026-12-12",
-   "prelims_utc": "2026-12-12T21:20:00Z",
-   "main_card_utc": "2026-12-12T23:20:00Z",
-   "approx": true,
-   "main_event": "Test vs. Test"
-  }
- ]
+ "events": []
 }
