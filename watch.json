@@ -1,0 +1,35 @@
+{
+  "checked": "2026-12-12",
+  "region": "US",
+  "note": "Hand-kept. Re-check when a promotion changes TV deals. Prices change; confirm at checkout.",
+  "promotions": {
+    "UFC": {
+      "watch": [
+        {"name": "Paramount+", "what": "All events: early prelims, prelims, main card", "cost": "Subscription, plans from $8.99/mo; no pay-per-view fee", "url": "https://www.paramountplus.com/"},
+        {"name": "CBS", "what": "Select numbered events only (main card simulcast)", "cost": "Free over the air"},
+        {"name": "UFC Fight Pass", "what": "Early prelims (listed for UFC 335)", "cost": "Subscription", "url": "https://ufcfightpass.com/"}
+      ],
+      "sources": ["https://www.paramountplus.com/shows/ufc/news/1011007/ufc-schedule-2026", "https://www.ufc.com/event/ufc-335"]
+    },
+    "BKFC": {
+      "watch": [
+        {"name": "BKFC+", "what": "Live events and full library", "cost": "$7.99/mo or $49.99/yr (unclear if any live events cost extra)", "url": "https://www.bkfc.com/subscription/bkfc-plus"}
+      ],
+      "unconfirmed": "Other outlets (DAZN, TrillerTV, Fubo) are not named on bkfc.com as of this date.",
+      "sources": ["https://www.bkfc.com/subscription/bkfc-plus", "https://www.bkfc.com/events"]
+    },
+    "RAF": {
+      "watch": [
+        {"name": "Fox Nation", "what": "All events, live and exclusive", "cost": "Subscription (regular price not confirmed; site promo $2.99 with code RAF)", "url": "https://nation.foxnews.com/"}
+      ],
+      "sources": ["https://www.realamericanfreestyle.com/"]
+    },
+    "RIZIN": {
+      "watch": [
+        {"name": "RIZIN.tv", "what": "Live events with English commentary", "cost": "Premium Pass $16.99/mo or $179.99/yr; single-event PPV (Super RIZIN 6: $19.99, also included in Premium Pass)", "url": "https://rizin.tv/"}
+      ],
+      "unconfirmed": "The official Japanese site says broadcast details for Super RIZIN 6 are still to be announced.",
+      "sources": ["https://rizin.tv/", "https://jp.rizinff.com/_ct/17870447"]
+    }
+  }
+}

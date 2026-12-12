@@ -1,0 +1,1039 @@
+{
+  "generated_utc": "2026-12-12T16:35:46Z",
+  "note": "Start times are typical times for each promotion, not confirmed per event (approx: true).",
+  "credit": "Event data from Wikipedia (CC BY-SA 4.0), https://en.wikipedia.org",
+  "warnings": [
+    "RIZIN: page '2027 in Rizin Fighting Federation' does not exist yet"
+  ],
+  "events": [
+    {
+      "id": "2026-12-12-ufc-335-oliveira-vs-lopes",
+      "name": "UFC 335: Oliveira vs. Lopes",
+      "promotion": "UFC",
+      "date": "2026-12-12",
+      "prelims_utc": "2026-12-13T00:00:00Z",
+      "main_card_utc": "2026-12-13T02:00:00Z",
+      "approx": true,
+      "venue": "T-Mobile Arena",
+      "location": "Las Vegas, Nevada, U.S.",
+      "main_event": "Charles Oliveira vs. Diego Lopes",
+      "title_fight": false,
+      "card": [
+        {
+          "weight": "Lightweight",
+          "a": "Charles Oliveira",
+          "b": "Diego Lopes",
+          "title": false,
+          "segment": "Main card (Paramount+ / CBS)",
+          "notes": "For the symbolic \"BMF\" title."
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Alex Pereira",
+          "b": "Sergei Pavlovich",
+          "title": false,
+          "segment": "Main card (Paramount+ / CBS)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Brandon Moreno",
+          "b": "Charles Johnson",
+          "title": false,
+          "segment": "Main card (Paramount+ / CBS)"
+        },
+        {
+          "weight": "Catchweight (165 lb)",
+          "a": "King Green",
+          "b": "Jared Gordon",
+          "title": false,
+          "segment": "Main card (Paramount+ / CBS)"
+        },
+        {
+          "weight": "Light Heavyweight",
+          "a": "Damian Pinas",
+          "b": "Christopher Ewert",
+          "title": false,
+          "segment": "Main card (Paramount+ / CBS)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Kyler Phillips",
+          "b": "Ethyn Ewing",
+          "title": false,
+          "segment": "Preliminary card (Paramount+ / CBS)"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Chase Hooper",
+          "b": "Chris Padilla",
+          "title": false,
+          "segment": "Preliminary card (Paramount+ / CBS)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Chris Gutiérrez",
+          "b": "Cody Haddon",
+          "title": false,
+          "segment": "Preliminary card (Paramount+ / CBS)"
+        },
+        {
+          "weight": "Catchweight (222 lb)",
+          "a": "Quentin Pasley",
+          "b": "Junior Tafa",
+          "title": false,
+          "segment": "Preliminary card (Paramount+ / CBS)"
+        },
+        {
+          "weight": "Women's Bantamweight",
+          "a": "Jacqueline Cavalcanti",
+          "b": "Michelle Montague",
+          "title": false,
+          "segment": "Early preliminary card (Paramount+ / Pluto TV)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Malcolm Wellmaker",
+          "b": "John Yannis",
+          "title": false,
+          "segment": "Early preliminary card (Paramount+ / Pluto TV)"
+        },
+        {
+          "weight": "Women's Strawweight",
+          "a": "Angela Hill",
+          "b": "Shanelle Dyer",
+          "title": false,
+          "segment": "Early preliminary card (Paramount+ / Pluto TV)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Roque Conceição",
+          "b": "Nilson Rojas",
+          "title": false,
+          "segment": "Early preliminary card (Paramount+ / Pluto TV)"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/UFC_335"
+    },
+    {
+      "id": "2026-12-19-raf-16-chimaev-vs-evans",
+      "name": "RAF 16: Chimaev vs. Evans",
+      "promotion": "RAF",
+      "date": "2026-12-19",
+      "prelims_utc": "2026-12-20T01:00:00Z",
+      "main_card_utc": "2026-12-20T01:00:00Z",
+      "approx": true,
+      "venue": "Nassau Coliseum",
+      "location": "Uniondale, New York, U.S.",
+      "main_event": "Khamzat Chimaev vs. Rashad Evans",
+      "title_fight": true,
+      "card": [
+        {
+          "weight": "Light Heavyweight",
+          "a": "Khamzat Chimaev",
+          "b": "Rashad Evans",
+          "title": true,
+          "segment": "Main card",
+          "notes": "For the RAF Light Heavyweight Crossover Championship."
+        },
+        {
+          "weight": "Catchweight",
+          "a": "Bo Nickal",
+          "b": "Yoel Romero",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Merab Dvalishvili",
+          "b": "Kenzo Biyong",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Real Woods",
+          "b": "Vito Arujau",
+          "title": true,
+          "segment": "Main card",
+          "notes": "For the RAF Featherweight Championship."
+        },
+        {
+          "weight": "Light Heavyweight",
+          "a": "Abdulrashid Sadulaev",
+          "b": "Trent Hidlay",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Sean O'Malley",
+          "b": "Marlon Moraes",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Zain Retherford",
+          "b": "Shamil Mamedov",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Wyatt Hendrickson",
+          "b": "Geno Petriashvili",
+          "title": true,
+          "segment": "Main card",
+          "notes": "For the RAF Heavyweight Championship."
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Jimmie Rivera",
+          "b": "Raul Rosas Jr.",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Cruiserweight",
+          "a": "Chris Foca",
+          "b": "Magomed Ramazanov",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Welterweight",
+          "a": "David Baev",
+          "b": "Quincy Monday",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Catchweight",
+          "a": "Tajmuraz Salkazanov",
+          "b": "Jayden James",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Ridge Lovett",
+          "b": "Jacori Teemer",
+          "title": true,
+          "segment": "Main card",
+          "notes": "For the RAF Lightweight Championship."
+        },
+        {
+          "weight": "Catchweight",
+          "a": "Aljamain Sterling",
+          "b": "Juan Archuleta",
+          "title": false,
+          "segment": "Main card"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/RAF_16"
+    },
+    {
+      "id": "2026-12-31-super-rizin-6",
+      "name": "Super Rizin 6",
+      "promotion": "RIZIN",
+      "date": "2026-12-31",
+      "prelims_utc": "2026-12-31T04:00:00Z",
+      "main_card_utc": "2026-12-31T06:00:00Z",
+      "approx": true,
+      "venue": "Vantelin Dome Nagoya",
+      "location": "Nagoya, Japan",
+      "main_event": "Razhabali Shaydullaev vs. Kyoma Akimoto",
+      "title_fight": true,
+      "card": [
+        {
+          "weight": "Featherweight",
+          "a": "Razhabali Shaydullaev",
+          "b": "Kyoma Akimoto",
+          "title": true,
+          "segment": "Main card (Rizin.tv)",
+          "notes": "For the Rizin Featherweight Championship."
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Luiz Gustavo",
+          "b": "Mikuru Asakura",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Shinya Aoki",
+          "b": "Taisei Sakuraba",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Danny Sabatello",
+          "b": "Yrysbek Tilenov",
+          "title": true,
+          "segment": "Main card (Rizin.tv)",
+          "notes": "For the Rizin Bantamweight Championship."
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Chihiro Suzuki",
+          "b": "Ren Sugiyama",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Women's Super Atomweight",
+          "a": "Saori Oshima",
+          "b": "Natalia Kuziutina",
+          "title": true,
+          "segment": "Main card (Rizin.tv)",
+          "notes": "For the vacant Rizin Women's Super Atomweight Championship."
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Kleber Koike Erbst",
+          "b": "Hyuma Yasui",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Jose Torres",
+          "b": "Enzo Massami Iamazato",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Tsuyoshi Sudario",
+          "b": "King Edokpolo",
+          "title": true,
+          "segment": "Main card (Rizin.tv)",
+          "notes": "Rizin Japan Heavyweight Grand Prix Final."
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Hiroya Kondo",
+          "b": "Joe Hiramoto",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Kyohei Takagi",
+          "b": "Tatsuki Shinotsuka",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Yutaro Muramoto",
+          "b": "Erson Yamamoto",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Catchweight (130 lb)",
+          "a": "Daichi Tomizawa",
+          "b": "Ryo Kawabata",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Alan Yamaniha",
+          "b": "Arihito Yamamoto",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Soru Hamaguchi",
+          "b": "Daisuke Kobayashi",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Masashi Inada",
+          "b": "Kosuke Kindaichi",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Christian Akira Matsuo",
+          "b": "Sora Kaneko",
+          "title": false,
+          "segment": "Main card (Rizin.tv)"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/2026_in_Rizin_Fighting_Federation#Super_Rizin_6",
+      "full_name": "Super Rizin 6: Shiwasu No Owari Nagoya Gekokujo Matsuri"
+    },
+    {
+      "id": "2027-01-16-ufc-fight-night-rodr-guez-vs-garcia",
+      "name": "UFC Fight Night: Rodríguez vs. Garcia",
+      "promotion": "UFC",
+      "date": "2027-01-16",
+      "prelims_utc": "2027-01-16T22:00:00Z",
+      "main_card_utc": "2027-01-17T01:00:00Z",
+      "approx": true,
+      "venue": "American Airlines Center",
+      "location": "Dallas, Texas, U.S.",
+      "main_event": "Yair Rodríguez vs. Steve Garcia",
+      "title_fight": false,
+      "card": [
+        {
+          "weight": "Featherweight",
+          "a": "Yair Rodríguez",
+          "b": "Steve Garcia",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Welterweight",
+          "a": "Daniel Rodriguez",
+          "b": "Roberto Soldić",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Welterweight",
+          "a": "Geoff Neal",
+          "b": "Chris Curtis",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Welterweight",
+          "a": "Chidi Njokuani",
+          "b": "Ignacio Bahamondes",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Ryan Spann",
+          "b": "Louie Sutherland",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Kennedy Nzechukwu",
+          "b": "Elisha Ellison",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Gilbert Urbina",
+          "b": "Robert Valentin",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Alden Coria",
+          "b": "Michael Aljarouj",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Carlos Diego Ferreira",
+          "b": "MarQuel Mederos",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Magomed Zaynukov",
+          "b": "Piero Guaylupo",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "John Garza",
+          "b": "Toshiomi Kazama",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Steven Asplund",
+          "b": "Gökhan Saricam",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Women's Strawweight",
+          "a": "Sam Hughes",
+          "b": "Karolina Kowalkiewicz",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodríguez_vs._Garcia"
+    },
+    {
+      "id": "2027-01-23-ufc-fight-night-bonfim-vs-brady",
+      "name": "UFC Fight Night: Bonfim vs. Brady",
+      "promotion": "UFC",
+      "date": "2027-01-23",
+      "prelims_utc": "2027-01-23T22:00:00Z",
+      "main_card_utc": "2027-01-24T01:00:00Z",
+      "approx": true,
+      "venue": "Meta Apex",
+      "location": "Las Vegas, Nevada, U.S.",
+      "main_event": "Gabriel Bonfim vs. Sean Brady",
+      "title_fight": false,
+      "card": [
+        {
+          "weight": "Welterweight",
+          "a": "Gabriel Bonfim",
+          "b": "Sean Brady",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Pat Sabatini",
+          "b": "Vinicius Oliveira",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Welterweight",
+          "a": "Neil Magny",
+          "b": "Daniil Donchenko",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Azamat Bekoev",
+          "b": "Eric McConico",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Yadier del Valle",
+          "b": "Ezra Elliott",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Trent Miller",
+          "b": "Nick Klein",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Ramon Taveras",
+          "b": "Roman Puga",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Jamall Emmers",
+          "b": "Ramiro Jiménez",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Women's Strawweight",
+          "a": "Anna Melisano",
+          "b": "Marina Spasić",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Women's Bantamweight",
+          "a": "Smilla Sundell",
+          "b": "Melissa Mullins",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+    },
+    {
+      "id": "2027-01-23-bkfsea-bruise-cruise-stewart-vs-duran",
+      "name": "BKFSea Bruise Cruise: Stewart vs. Duran",
+      "promotion": "BKFC",
+      "date": "2027-01-23",
+      "prelims_utc": "2027-01-24T00:00:00Z",
+      "main_card_utc": "2027-01-24T02:00:00Z",
+      "approx": true,
+      "venue": "Norwegian Jewel",
+      "location": "The Bahamas",
+      "main_event": "Kai Stewart vs. Bryan Duran",
+      "title_fight": true,
+      "card": [
+        {
+          "weight": "Featherweight 66 kg",
+          "a": "Kai Stewart",
+          "b": "Bryan Duran",
+          "title": true,
+          "notes": "For the BKFC Featherweight Championship."
+        },
+        {
+          "weight": "Welterweight 75 kg",
+          "a": "George Thorpe",
+          "b": "Josh Kuhne",
+          "title": false
+        },
+        {
+          "weight": "Featherweight 66 kg",
+          "a": "Nathan Rivera",
+          "b": "Brandon Meneses",
+          "title": false
+        },
+        {
+          "weight": "Ironweight 102 kg",
+          "a": "Julio Perez Rodriguez",
+          "b": "Gabriel Mota",
+          "title": false
+        },
+        {
+          "weight": "Featherweight 66 kg",
+          "a": "Ramiro Figueroa",
+          "b": "Mick Whitehead",
+          "title": false
+        },
+        {
+          "weight": "Lightweight 70 kg",
+          "a": "Famez",
+          "b": "Josh Marer",
+          "title": false
+        },
+        {
+          "weight": "Featherweight 66 kg",
+          "a": "Joey Gambino",
+          "b": "Matt Denning",
+          "title": false
+        },
+        {
+          "weight": "Lightweight 70 kg",
+          "a": "Cole Ferrell",
+          "b": "Amos Collins",
+          "title": false
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFSea_Bruise_Cruise:_Stewart_vs._Duran"
+    },
+    {
+      "id": "2027-01-23-raf-17-tsarukyan-vs-cejudo",
+      "name": "RAF 17: Tsarukyan vs. Cejudo",
+      "promotion": "RAF",
+      "date": "2027-01-23",
+      "prelims_utc": "2027-01-24T01:00:00Z",
+      "main_card_utc": "2027-01-24T01:00:00Z",
+      "approx": true,
+      "venue": "Bojangles Coliseum",
+      "location": "Charlotte, North Carolina, U.S.",
+      "main_event": "Arman Tsarukyan vs. Henry Cejudo",
+      "title_fight": true,
+      "card": [
+        {
+          "weight": "Catchweight (168 lb)",
+          "a": "Arman Tsarukyan",
+          "b": "Henry Cejudo",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Cruiserweight",
+          "a": "Parker Keckeisen",
+          "b": "Levi Haines",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Cruiserweight",
+          "a": "Kyle Dake",
+          "b": "Abubakr Abakarov",
+          "title": true,
+          "segment": "Main card",
+          "notes": "For the RAF Cruiserweight Championship."
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Johnni DiJulius",
+          "b": "Darrion Caldwell",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Cruiserweight",
+          "a": "Chris Weidman",
+          "b": "Brendan Allen",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Women's Strawweight",
+          "a": "Lucía Yépez",
+          "b": "Victoria Anthony",
+          "title": true,
+          "segment": "Main card",
+          "notes": "For the RAF Women's Strawweight Championship."
+        },
+        {
+          "weight": "Light Heavyweight",
+          "a": "Abdulrashid Sadulaev",
+          "b": "Stephen Buchanan",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Light Heavyweight",
+          "a": "Umar Nurmagomedov",
+          "b": "Farid Basharat",
+          "title": false,
+          "segment": "Main card"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/RAF_17"
+    },
+    {
+      "id": "2027-01-30-ufc-336-van-vs-kape",
+      "name": "UFC 336: Van vs. Kape",
+      "promotion": "UFC",
+      "date": "2027-01-30",
+      "prelims_utc": "2027-01-31T00:00:00Z",
+      "main_card_utc": "2027-01-31T02:00:00Z",
+      "approx": true,
+      "venue": "Scotiabank Arena",
+      "location": "Toronto, Ontario, Canada",
+      "main_event": "Joshua Van vs. Manel Kape",
+      "title_fight": true,
+      "card": [
+        {
+          "weight": "Flyweight",
+          "a": "Joshua Van",
+          "b": "Manel Kape",
+          "title": true,
+          "segment": "Fight card (Paramount+)",
+          "notes": "For the UFC Flyweight Championship."
+        },
+        {
+          "weight": "Welterweight",
+          "a": "Carlos Prates",
+          "b": "Michael Morales",
+          "title": true,
+          "segment": "Fight card (Paramount+)",
+          "notes": "For the interim UFC Welterweight Championship."
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Lance Gibson Jr.",
+          "b": "Michael Johnson",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Tanner Boser",
+          "b": "José Montanha",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Marc-André Barriault",
+          "b": "Tresean Gore",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Gable Steveson",
+          "b": "Terrance Chatman",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Serhiy Sidey",
+          "b": "Louis Lee Scott",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Welterweight",
+          "a": "Cameron Nelson",
+          "b": "Sean Clancy Jr.",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Julien Leblanc",
+          "b": "Vlasto Čepo",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/UFC_336"
+    },
+    {
+      "id": "2027-02-05-bkfc-fight-night-palm-desert-kurdanov-vs-peralta",
+      "name": "BKFC Fight Night Palm Desert: Kurdanov vs. Peralta",
+      "promotion": "BKFC",
+      "date": "2027-02-05",
+      "prelims_utc": "2027-02-06T02:00:00Z",
+      "main_card_utc": "2027-02-06T04:00:00Z",
+      "approx": true,
+      "venue": "Acrisure Arena",
+      "location": "Palm Desert, California",
+      "main_event": "Abdulkarim Kurdanov vs. Robbie Peralta",
+      "title_fight": false,
+      "card": [
+        {
+          "weight": "TBA",
+          "a": "Abdulkarim Kurdanov",
+          "b": "Robbie Peralta",
+          "title": false
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_Fight_Night_Palm_Desert:_Kurdanov_vs._Peralta"
+    },
+    {
+      "id": "2027-02-07-ufc-fight-night-salkilld-vs-saint-denis",
+      "name": "UFC Fight Night: Salkilld vs. Saint Denis",
+      "promotion": "UFC",
+      "date": "2027-02-07",
+      "prelims_utc": "2027-02-06T22:00:00Z",
+      "main_card_utc": "2027-02-07T01:00:00Z",
+      "approx": true,
+      "venue": "Afterpay Arena",
+      "location": "Sydney, Australia",
+      "main_event": "Quillan Salkilld vs. Benoît Saint Denis",
+      "title_fight": false,
+      "card": [
+        {
+          "weight": "Lightweight",
+          "a": "Quillan Salkilld",
+          "b": "Benoît Saint Denis",
+          "title": false,
+          "segment": "Main card (Paramount+)"
+        },
+        {
+          "weight": "Light Heavyweight",
+          "a": "Bogdan Guskov",
+          "b": "Robert Whittaker",
+          "title": false,
+          "segment": "Main card (Paramount+)"
+        },
+        {
+          "weight": "Welterweight",
+          "a": "Jonathan Micallef",
+          "b": "Sam Patterson",
+          "title": false,
+          "segment": "Main card (Paramount+)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Marwan Rahiki",
+          "b": "Yoo Joo-sang",
+          "title": false,
+          "segment": "Main card (Paramount+)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Kaan Ofli",
+          "b": "Joanderson Brito",
+          "title": false,
+          "segment": "Main card (Paramount+)"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Salkilld_vs._Saint_Denis"
+    },
+    {
+      "id": "2027-02-13-ufc-fight-night-pyfer-vs-nickal",
+      "name": "UFC Fight Night: Pyfer vs. Nickal",
+      "promotion": "UFC",
+      "date": "2027-02-13",
+      "prelims_utc": "2027-02-13T22:00:00Z",
+      "main_card_utc": "2027-02-14T01:00:00Z",
+      "approx": true,
+      "venue": "Rocket Arena",
+      "location": "Cleveland, Ohio, U.S.",
+      "main_event": "Joe Pyfer vs. Bo Nickal",
+      "title_fight": false,
+      "card": [
+        {
+          "weight": "Middleweight",
+          "a": "Joe Pyfer",
+          "b": "Bo Nickal",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Cody Garbrandt",
+          "b": "Carlos Vera",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Jovan Leka",
+          "b": "Thomas Petersen",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Taner Trembley",
+          "b": "Manolo Zecchini",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Mitch Raposo",
+          "b": "Alex Perez",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Sean King III",
+          "b": "Ollie Schmid",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Cezary Oleksiejczuk",
+          "b": "Ryan Loder",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Pyfer_vs._Nickal"
+    },
+    {
+      "id": "2027-02-13-raf-18-dvalishvili-vs-johnson",
+      "name": "RAF 18: Dvalishvili vs. Johnson",
+      "promotion": "RAF",
+      "date": "2027-02-13",
+      "prelims_utc": "2027-02-14T01:00:00Z",
+      "main_card_utc": "2027-02-14T01:00:00Z",
+      "approx": true,
+      "venue": "Save Mart Center",
+      "location": "Fresno, California, U.S.",
+      "main_event": "Merab Dvalishvili vs. Demetrious Johnson",
+      "title_fight": true,
+      "card": [
+        {
+          "weight": "Lightweight",
+          "a": "Merab Dvalishvili",
+          "b": "Demetrious Johnson",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Women's Catchweight",
+          "a": "Julianna Peña",
+          "b": "Cris Cyborg",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Women's Middleweight",
+          "a": "Kennedy Blades",
+          "b": "Aspen Ladd",
+          "title": true,
+          "segment": "Main card",
+          "notes": "For the RAF Women's Middleweight Championship."
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/RAF_18"
+    },
+    {
+      "id": "2027-02-14-bkfc-99-sheffield-bonner-vs-franco",
+      "name": "BKFC 99 Sheffield: Bonner vs. Franco",
+      "promotion": "BKFC",
+      "date": "2027-02-14",
+      "prelims_utc": "2027-02-14T19:00:00Z",
+      "main_card_utc": "2027-02-14T21:00:00Z",
+      "approx": true,
+      "venue": "Utilita Arena Sheffield",
+      "location": "Sheffield, England",
+      "main_event": "Ben Bonner vs. Rico Franco",
+      "title_fight": true,
+      "card": [
+        {
+          "weight": "Lightweight 70 kg",
+          "a": "Ben Bonner",
+          "b": "Rico Franco",
+          "title": true,
+          "notes": "For the BKFC Lightweight Championship."
+        },
+        {
+          "weight": "Lightweight 70 kg",
+          "a": "Jimmy Sweeney",
+          "b": "James Lilley",
+          "title": false
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_99_Sheffield:_Bonner_vs._Franco"
+    },
+    {
+      "id": "2027-02-20-ufc-337",
+      "name": "UFC 337",
+      "promotion": "UFC",
+      "date": "2027-02-20",
+      "prelims_utc": "2027-02-21T00:00:00Z",
+      "main_card_utc": "2027-02-21T02:00:00Z",
+      "approx": true,
+      "venue": "Kia Center",
+      "location": "Orlando, Florida, U.S.",
+      "main_event": null,
+      "title_fight": false,
+      "card": [],
+      "source": "https://en.wikipedia.org/wiki/UFC_337"
+    },
+    {
+      "id": "2027-02-27-ufc-fight-night-300",
+      "name": "UFC Fight Night 300",
+      "promotion": "UFC",
+      "date": "2027-02-27",
+      "prelims_utc": "2027-02-27T22:00:00Z",
+      "main_card_utc": "2027-02-28T01:00:00Z",
+      "approx": true,
+      "venue": "Meta Apex",
+      "location": "Las Vegas, Nevada, U.S.",
+      "main_event": null,
+      "title_fight": false,
+      "card": [],
+      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300"
+    },
+    {
+      "id": "2027-03-06-ufc-fight-night-301",
+      "name": "UFC Fight Night 301",
+      "promotion": "UFC",
+      "date": "2027-03-06",
+      "prelims_utc": "2027-03-06T22:00:00Z",
+      "main_card_utc": "2027-03-07T01:00:00Z",
+      "approx": true,
+      "venue": "Meta Apex",
+      "location": "Las Vegas, Nevada, U.S.",
+      "main_event": null,
+      "title_fight": false,
+      "card": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_UFC_events"
+    }
+  ]
+}
