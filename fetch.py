@@ -49,7 +49,9 @@ ET = "America/New_York"
 # UFC (Paramount+ era, 2026+). Sources: ufc.com/events and ufc.com/event/ufc-335,
 #   paramountplus.com "UFC schedule 2026" (updated Dec 7, 2026):
 #   - Numbered events in North America: early prelims 5 PM ET, prelims 7 PM ET,
-#     main card 9 PM ET (UFC 335).
+#     main card 9 PM ET (UFC 335). Decision (Dec 12, 2026): numbered events use
+#     EARLY prelims (5 PM ET) as the prelim time, because some numbered cards
+#     (UFC 336 Toronto) list regular prelims at 5 PM; a 4 PM alert is never late.
 #   - Fight Nights in North America: prelims 5 PM ET, main card 8 PM ET
 #     (Dallas Jan 16, Toronto Jan 30, 2027 listings; some Apex cards run 7/9).
 #   - Australia: prelims 5 PM ET / main 8 PM ET Saturday, which is Sunday
@@ -75,7 +77,7 @@ ET = "America/New_York"
 # venues whose Wikipedia date is not the local show date).
 # ---------------------------------------------------------------------------
 UFC_RULES = {
-    "na_numbered": (ET, "19:00", "21:00", 0),
+    "na_numbered": (ET, "17:00", "21:00", 0),  # early prelims
     "na_fightnight": (ET, "17:00", "20:00", 0),
     "australia": ("Australia/Sydney", "09:00", "12:00", 0),
     "uk": ("Europe/London", "17:00", "20:00", 0),

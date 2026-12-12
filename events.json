@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T16:35:46Z",
+  "generated_utc": "2026-12-12T18:17:33Z",
   "note": "Start times are typical times for each promotion, not confirmed per event (approx: true).",
   "credit": "Event data from Wikipedia (CC BY-SA 4.0), https://en.wikipedia.org",
   "warnings": [
@@ -11,7 +11,7 @@
       "name": "UFC 335: Oliveira vs. Lopes",
       "promotion": "UFC",
       "date": "2026-12-12",
-      "prelims_utc": "2026-12-13T00:00:00Z",
+      "prelims_utc": "2026-12-12T22:00:00Z",
       "main_card_utc": "2026-12-13T02:00:00Z",
       "approx": true,
       "venue": "T-Mobile Arena",
@@ -709,7 +709,7 @@
       "name": "UFC 336: Van vs. Kape",
       "promotion": "UFC",
       "date": "2027-01-30",
-      "prelims_utc": "2027-01-31T00:00:00Z",
+      "prelims_utc": "2027-01-30T22:00:00Z",
       "main_card_utc": "2027-01-31T02:00:00Z",
       "approx": true,
       "venue": "Scotiabank Arena",
@@ -995,7 +995,7 @@
       "name": "UFC 337",
       "promotion": "UFC",
       "date": "2027-02-20",
-      "prelims_utc": "2027-02-21T00:00:00Z",
+      "prelims_utc": "2027-02-20T22:00:00Z",
       "main_card_utc": "2027-02-21T02:00:00Z",
       "approx": true,
       "venue": "Kia Center",
