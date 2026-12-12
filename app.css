@@ -88,3 +88,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 .credit { padding: 24px 20px 28px; font-size: 11px; color: #6f6f6f; line-height: 1.5; }
 .credit a { color: #9a9a9a; }
+
+/* Alerts */
+.bell { position: relative; width: 44px; height: 44px; border: 1px solid var(--border); background: #161616; display: flex; align-items: center; justify-content: center; color: var(--fg); }
+.bell .dot { position: absolute; top: 8px; right: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+.cta { display: block; width: 100%; height: 52px; border: 0; background: var(--red); color: var(--bg); font-family: var(--head); font-size: 20px; letter-spacing: 1px; text-transform: uppercase; }
+.cta:disabled { opacity: .6; }
+.cta.ghost { background: transparent; color: var(--fg); border: 1px solid var(--border); }
+.btns { display: flex; gap: 8px; margin-top: 10px; }
+.code { width: 100%; background: #161616; color: var(--fg); border: 1px solid var(--border); padding: 10px; font: 12px/1.4 ui-monospace, Menlo, monospace; word-break: break-all; resize: none; }
+.on { font-family: var(--head); font-size: 24px; text-transform: uppercase; color: #34c759; margin-bottom: 14px; }
+.steps { margin: 0; padding-left: 20px; line-height: 1.9; }
+.err { color: var(--red); }

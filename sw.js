@@ -1,5 +1,5 @@
 // Offline support: same-origin files network-first (so updates show up), fonts cache-first.
-var CACHE = "fight-alerts-v1";
+var CACHE = "fight-alerts-v2";
 var SHELL = ["./", "index.html", "app.css", "app.js", "events.json", "watch.json", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", function (e) {
@@ -34,5 +34,29 @@ self.addEventListener("fetch", function (e) {
     return res;
   }).catch(function () {
     return caches.match(req, { ignoreSearch: true }).then(function (hit) { return hit || caches.match("index.html"); });
+  }));
+});
+
+// Push reminders (sent by the reminder GitHub Action, remind.py).
+self.addEventListener("push", function (e) {
+  var d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (err) { d = { body: e.data && e.data.text() }; }
+  e.waitUntil(self.registration.showNotification(d.title || "Fight Alerts", {
+    body: d.body || "",
+    tag: d.tag || undefined,
+    icon: "icon-192.png",
+    badge: "icon-192.png",
+    data: { url: d.url || "./" }
+  }));
+});
+
+self.addEventListener("notificationclick", function (e) {
+  e.notification.close();
+  var url = new URL((e.notification.data && e.notification.data.url) || "./", self.registration.scope).href;
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(function (list) {
+    for (var i = 0; i < list.length; i++) {
+      if ("focus" in list[i]) { list[i].navigate && list[i].navigate(url); return list[i].focus(); }
+    }
+    return self.clients.openWindow(url);
   }));
 });

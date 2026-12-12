@@ -22,3 +22,12 @@ python3 fetch.py --cache  # reuse saved responses in .cache/ (for development)
 - `watch.json` is a hand-kept where-to-watch table (US), dated.
 
 Event data from Wikipedia, licensed CC BY-SA 4.0.
+
+## Reminders (Phase 4)
+
+- In the app: bell → **Turn on alerts** (home-screen app only, iOS 16.4+) → it shows a code (`FA1.…`) to text to Daryn.
+- `remind.py`, run every ~15 min by `.github/workflows/remind.yml`: sends a push ~24 h and ~1 h before each card's prelims (`events.json` + hand-added `test_events.json`), using `pywebpush`.
+- `sent.json` (committed by the Action) records what went out, so nothing is sent twice even when GitHub's timer runs late.
+- Secrets: `VAPID_PRIVATE_KEY` (private half of the key pair; the public half is in `app.js`) and `PUSH_SUBSCRIPTIONS` (one code per line).
+- `python3 remind.py --dry-run [--now 2026-12-12T21:05:00Z]` shows what would be sent. Actions → Reminders → Run workflow with "test" ticked sends a test push now.
+- GitHub pauses scheduled workflows after 60 days with no commits; the weekly refresh and `sent.json` commits keep it alive.

@@ -67,7 +67,9 @@
     var now = new Date();
     var list = upcoming(now);
     var next = list[0];
-    var html = '<header class="top"><h1 class="brand">Fight <span>Alerts</span></h1></header>';
+    var html = '<header class="top"><h1 class="brand">Fight <span>Alerts</span></h1>' +
+      '<a class="bell" href="#alerts" aria-label="Alerts"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>' +
+      (localStorage.getItem("alertsOn") ? "" : '<span class="dot"></span>') + "</a></header>";
 
     if (next) {
       var s = start(next);
@@ -203,11 +205,109 @@
       '<div class="day2">' + esc(fmt(d, { timeZoneName: "short" }).split(" ").pop()) + " · " + esc(dayStr(d)) + "</div></div>";
   }
 
+  // ---------- alerts screen ----------
+  // Public half of the VAPID key pair; the private half is a GitHub secret.
+  var VAPID_PUBLIC = "BKLiqqlppGlpqeInWOe1nOgjybzl7Zds1P68cfPj1kfz0HM6ahKv6ZVXI1e2O-jjwDjdclRO6xG-yXpnS_8eC24";
+
+  function b64urlToBytes(s) {
+    s = s.replace(/-/g, "+").replace(/_/g, "/");
+    while (s.length % 4) s += "=";
+    var bin = atob(s), out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function subToCode(sub) {
+    var j = sub.toJSON();
+    var slim = JSON.stringify({ endpoint: j.endpoint, keys: { p256dh: j.keys.p256dh, auth: j.keys.auth } });
+    return "FA1." + btoa(slim).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+  function isStandalone() {
+    return window.navigator.standalone === true || window.matchMedia("(display-mode: standalone)").matches;
+  }
+  function pushSupported() {
+    return "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+  }
+
+  function renderAlerts(msg) {
+    var html = '<header class="top"><a class="back" href="#">' +
+      '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back</a></header>';
+    html += '<div class="ev-head"><h1 class="title">Alerts</h1>' +
+      '<div class="sub">A reminder the day before and about 1 hour before the prelims of every card.</div></div>';
+    html += '<section class="section" id="alerts-body"><p class="note">Checking…</p></section>';
+    app.innerHTML = html;
+    var body = document.getElementById("alerts-body");
+
+    if (!pushSupported()) {
+      body.innerHTML = isStandalone()
+        ? '<p class="note">This phone doesn\'t support alerts. iPhone needs iOS 16.4 or newer.</p>'
+        : '<h2>Add to Home Screen first</h2><ol class="steps"><li>Tap <b>Share</b> in Safari</li><li>Tap <b>Add to Home Screen</b></li><li>Open Fight Alerts from your home screen</li><li>Come back here and tap <b>Turn on alerts</b></li></ol>' +
+          '<p class="note">iPhone only allows alerts from the home-screen app, not a Safari tab.</p>';
+      return;
+    }
+    if (Notification.permission === "denied") {
+      body.innerHTML = '<p class="note">Alerts are blocked. Turn them on in Settings → Notifications → Fight Alerts, then come back.</p>';
+      return;
+    }
+    navigator.serviceWorker.ready.then(function (reg) {
+      return reg.pushManager.getSubscription();
+    }).then(function (sub) {
+      if (sub && Notification.permission === "granted") showCode(body, sub, msg);
+      else showButton(body);
+    }).catch(function () { showButton(body); });
+  }
+
+  function showButton(body) {
+    body.innerHTML = '<button class="cta" id="turn-on">Turn on alerts</button>' +
+      '<p class="note">Your phone will ask to allow notifications. Tap Allow.</p>';
+    document.getElementById("turn-on").addEventListener("click", function () {
+      var btn = this; btn.disabled = true; btn.textContent = "Turning on…";
+      // iOS needs the permission prompt to start straight from the tap.
+      Notification.requestPermission().then(function (perm) {
+        if (perm !== "granted") throw new Error("Notifications not allowed.");
+        return navigator.serviceWorker.ready;
+      }).then(function (reg) {
+        return reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64urlToBytes(VAPID_PUBLIC) });
+      }).then(function () {
+        localStorage.setItem("alertsOn", "1");
+        renderAlerts("new");
+      }).catch(function (err) {
+        btn.disabled = false; btn.textContent = "Turn on alerts";
+        var p = document.createElement("p"); p.className = "note err";
+        p.textContent = (err && err.message) || "Couldn't turn on alerts.";
+        body.appendChild(p);
+      });
+    });
+  }
+
+  function showCode(body, sub, msg) {
+    localStorage.setItem("alertsOn", "1");
+    var code = subToCode(sub);
+    body.innerHTML = '<div class="on">' + (msg === "new" ? "Alerts allowed ✓" : "Alerts are on ✓") + "</div>" +
+      "<h2>Last step: send this code to Daryn</h2>" +
+      '<p class="note" style="margin-bottom:10px">Alerts start once he adds it. You only do this once.</p>' +
+      '<textarea class="code" readonly rows="5">' + esc(code) + "</textarea>" +
+      '<div class="btns">' + (navigator.share ? '<button class="cta" id="share">Text it</button>' : "") +
+      '<button class="cta ghost" id="copy">Copy code</button></div>';
+    var ta = body.querySelector(".code");
+    if (navigator.share) document.getElementById("share").addEventListener("click", function () {
+      navigator.share({ text: code }).catch(function () {});
+    });
+    document.getElementById("copy").addEventListener("click", function () {
+      var b = this;
+      var done = function () { b.textContent = "Copied ✓"; };
+      if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, function () { ta.select(); document.execCommand("copy"); done(); });
+      else { ta.select(); document.execCommand("copy"); done(); }
+    });
+  }
+
   // ---------- routing ----------
   function route() {
     clearInterval(timer);
     var m = location.hash.match(/^#e\/(.+)$/);
-    if (m) {
+    if (location.hash === "#alerts") {
+      renderAlerts();
+      window.scrollTo(0, 0);
+    } else if (m) {
       listScroll = listScroll || 0;
       renderEvent(decodeURIComponent(m[1]));
       window.scrollTo(0, 0);
@@ -221,7 +321,7 @@
     }
   }
   window.addEventListener("scroll", function () {
-    if (!location.hash.match(/^#e\//)) listScroll = window.scrollY;
+    if (!location.hash.match(/^#(e\/|alerts)/)) listScroll = window.scrollY;
   }, { passive: true });
   window.addEventListener("hashchange", route);
 
