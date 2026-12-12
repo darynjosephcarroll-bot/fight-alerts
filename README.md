@@ -2,6 +2,13 @@
 
 A small home-screen web app with upcoming UFC, RIZIN, BKFC and RAF cards, where to watch, and reminders before the prelims.
 
+## App (Phase 2)
+
+Plain HTML/CSS/JS, no build step: `index.html`, `app.css`, `app.js`, `sw.js` (offline), `manifest.webmanifest`, icons (`icon.svg` is the source).
+Hosted on GitHub Pages: https://darynjosephcarroll-bot.github.io/fight-alerts/
+
+Run locally: `python3 -m http.server 8767`, then open http://localhost:8767.
+
 ## Data (Phase 1)
 
 ```
