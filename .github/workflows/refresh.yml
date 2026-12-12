@@ -1,0 +1,46 @@
+# Weekly refresh: re-run fetch.py (2 polite Wikipedia API requests) and
+# commit events.json only when the events themselves changed.
+name: Weekly refresh
+
+on:
+  schedule:
+    - cron: "17 12 * * 1"   # Mondays 12:17 UTC (after the weekend's cards)
+  workflow_dispatch:        # "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch events from Wikipedia
+        run: python3 fetch.py
+
+      - name: Sanity check (don't publish an empty schedule)
+        run: |
+          python3 -c "import json,sys; n=len(json.load(open('events.json'))['events']); print(n,'events'); sys.exit(0 if n>=3 else 'Too few events; Wikipedia layout may have changed')"
+
+      - name: Commit if the events changed
+        run: |
+          # generated_utc changes on every run; ignore it when deciding.
+          if git diff --quiet -I '"generated_utc"' -- events.json; then
+            echo "No event changes; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add events.json
+          git commit -m "Weekly refresh: events.json"
+          git push
