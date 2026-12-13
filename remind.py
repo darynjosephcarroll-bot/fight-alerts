@@ -4,8 +4,9 @@
 Run every ~15 minutes by .github/workflows/remind.yml.
 
 Two alerts per card, each sent once:
-  "24h"  once the prelims are 24 h away (until 1 h before)
-  "1h"   once the prelims are 1 h away (until 30 min after they start)
+  "24h"  once the prelims are 24 h away (until 90 min before)
+  "1h"   once the prelims are 90 min away (until 30 min after they start);
+         90 min, not 60, because GitHub often runs the 15-min timer late
 
 GitHub's scheduler can run late or skip runs, so an alert is "due" from its
 time onward rather than inside a fixed window; sent.json (committed by the
@@ -39,8 +40,8 @@ VAPID_SUB = "https://darynjosephcarroll-bot.github.io"  # bare host only (py_vap
 
 ALERTS = [
     # kind, how long before start it becomes due, until when it is still worth sending
-    ("24h", timedelta(hours=24), timedelta(hours=-1)),
-    ("1h", timedelta(hours=1), timedelta(minutes=30)),
+    ("24h", timedelta(hours=24), timedelta(minutes=-90)),
+    ("1h", timedelta(minutes=90), timedelta(minutes=30)),
 ]
 KEEP_SENT_DAYS = 14
 
@@ -97,7 +98,7 @@ def message(e, kind, now):
     mins = round((start - now).total_seconds() / 60)
     if mins <= 0:
         when = "starting now"
-    elif mins < 90:
+    elif mins <= 100:
         when = "in about %d min" % mins if kind != "1h" or abs(mins - 60) > 10 else "in about 1 hour"
     elif mins >= 20 * 60:
         when = "tomorrow"
