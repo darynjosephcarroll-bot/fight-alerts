@@ -1,5 +1,5 @@
 // Offline support: same-origin files network-first (so updates show up), fonts cache-first.
-var CACHE = "fight-alerts-v2";
+var CACHE = "fight-alerts-v3";
 var SHELL = ["./", "index.html", "app.css", "app.js", "events.json", "watch.json", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", function (e) {

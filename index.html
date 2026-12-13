@@ -14,8 +14,19 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Anton&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600&family=Rajdhani:wght@600;700&display=swap">
 <link rel="stylesheet" href="app.css">
+<script>
+// Apply the saved look before first paint (no flash). Picker is on the Alerts screen.
+(function () {
+  var t = null; try { t = localStorage.getItem("theme"); } catch (e) {}
+  var bg = { main: "#121418", program: "#f4efe4", neon: "#07070e" };
+  if (bg[t]) {
+    document.documentElement.setAttribute("data-theme", t);
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", bg[t]);
+  }
+})();
+</script>
 </head>
 <body>
 <main id="app" aria-live="polite"></main>

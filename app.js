@@ -2,7 +2,14 @@
 (function () {
   "use strict";
 
-  var COLORS = { UFC: "#ff3b30", RIZIN: "#ff5fa2", BKFC: "#f5c518", RAF: "#4da3ff" };
+  // Promotion colors come from CSS (--c-UFC etc.) so each look can tune them.
+  function promoColor(p) { return /^(UFC|RIZIN|BKFC|RAF)$/.test(p) ? "var(--c-" + p + ")" : "var(--fg)"; }
+  var THEMES = [
+    { id: "poster", name: "Fight Poster", bg: "#0b0b0b" },
+    { id: "main", name: "Main Event", bg: "#121418" },
+    { id: "program", name: "Fight Program", bg: "#f4efe4" },
+    { id: "neon", name: "Neon Arena", bg: "#07070e" }
+  ];
   var PROMOS = ["All", "UFC", "RIZIN", "BKFC", "RAF"];
   var OVER_AFTER_MS = 4 * 3600 * 1000; // a card counts as finished 4 h after the main card starts
 
@@ -98,7 +105,7 @@
       var d = start(e);
       html += '<li class="item"><a href="#e/' + encodeURIComponent(e.id) + '">' +
         '<div class="date"><div class="mon">' + esc(fmt(d, { month: "short" }).toUpperCase()) + '</div><div class="day">' + d.getDate() + "</div></div>" +
-        '<div class="info"><div class="tags"><span class="promo" style="color:' + (COLORS[e.promotion] || "#f5f5f5") + '">' + esc(promoLabel(e)) + "</span>" +
+        '<div class="info"><div class="tags"><span class="promo" style="color:' + promoColor(e.promotion) + '">' + esc(promoLabel(e)) + "</span>" +
         (e.title_fight ? '<span class="tag-title">TITLE</span>' : "") + "</div>" +
         '<div class="main">' + esc(headline(e)) + "</div>" +
         '<div class="sub">' + esc(fmt(d, { weekday: "short" })) + " " + esc(timeStr(d)) + " ~ · " + esc(firstWatch(e)) + "</div>" +
@@ -140,7 +147,7 @@
   function renderEvent(id) {
     var e = data.events.filter(function (x) { return x.id === id; })[0];
     if (!e) { location.hash = ""; return; }
-    var color = COLORS[e.promotion] || "#f5f5f5";
+    var color = promoColor(e.promotion);
     var s = start(e), m = mainStart(e);
     var html = '<header class="top"><a class="back" href="#">' +
       '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back</a></header>';
@@ -232,9 +239,11 @@
     var html = '<header class="top"><a class="back" href="#">' +
       '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back</a></header>';
     html += '<div class="ev-head"><h1 class="title">Alerts</h1>' +
-      '<div class="sub">A reminder the day before and about 1 hour before the prelims of every card.</div></div>';
+      '<div class="sub">A reminder the day before and about 90 minutes before the prelims of every card.</div></div>';
     html += '<section class="section" id="alerts-body"><p class="note">Checking…</p></section>';
+    html += lookPicker();
     app.innerHTML = html;
+    bindLookPicker();
     var body = document.getElementById("alerts-body");
 
     if (!pushSupported()) {
@@ -254,6 +263,35 @@
       if (sub && Notification.permission === "granted") showCode(body, sub, msg);
       else showButton(body);
     }).catch(function () { showButton(body); });
+  }
+
+  // ---------- look picker ----------
+  function currentTheme() {
+    var t = localStorage.getItem("theme");
+    return THEMES.some(function (x) { return x.id === t; }) ? t : "poster";
+  }
+  function applyTheme(id) {
+    var t = THEMES.filter(function (x) { return x.id === id; })[0] || THEMES[0];
+    if (t.id === "poster") document.documentElement.removeAttribute("data-theme");
+    else document.documentElement.setAttribute("data-theme", t.id);
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", t.bg);
+    localStorage.setItem("theme", t.id);
+  }
+  function lookPicker() {
+    var cur = currentTheme();
+    return '<section class="section"><h2>Look</h2><div class="looks" role="group" aria-label="App look">' +
+      THEMES.map(function (t) {
+        return '<button class="look" data-theme-id="' + t.id + '" aria-pressed="' + (t.id === cur) + '">' +
+          '<span class="sw sw-' + t.id + '" aria-hidden="true"></span>' + esc(t.name) + "</button>";
+      }).join("") + "</div></section>";
+  }
+  function bindLookPicker() {
+    app.querySelectorAll(".look").forEach(function (b) {
+      b.addEventListener("click", function () {
+        applyTheme(b.getAttribute("data-theme-id"));
+        app.querySelectorAll(".look").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      });
+    });
   }
 
   function showButton(body) {
