@@ -1,129 +1,11 @@
 {
-  "generated_utc": "2026-12-14T14:10:59Z",
+  "generated_utc": "2026-12-21T13:20:55Z",
   "note": "Start times are typical times for each promotion, not confirmed per event (approx: true).",
   "credit": "Event data from Wikipedia (CC BY-SA 4.0), https://en.wikipedia.org",
   "warnings": [
     "RIZIN: page '2027 in Rizin Fighting Federation' does not exist yet"
   ],
   "events": [
-    {
-      "id": "2026-12-19-raf-16-chimaev-vs-evans",
-      "name": "RAF 16: Chimaev vs. Evans",
-      "promotion": "RAF",
-      "date": "2026-12-19",
-      "prelims_utc": "2026-12-20T01:00:00Z",
-      "main_card_utc": "2026-12-20T01:00:00Z",
-      "approx": true,
-      "venue": "Nassau Coliseum",
-      "location": "Uniondale, New York, U.S.",
-      "main_event": "Khamzat Chimaev vs. Rashad Evans",
-      "title_fight": true,
-      "card": [
-        {
-          "weight": "Light Heavyweight",
-          "a": "Khamzat Chimaev",
-          "b": "Rashad Evans",
-          "title": true,
-          "segment": "Main card",
-          "notes": "For the RAF Light Heavyweight Crossover Championship."
-        },
-        {
-          "weight": "Catchweight",
-          "a": "Bo Nickal",
-          "b": "Yoel Romero",
-          "title": false,
-          "segment": "Main card"
-        },
-        {
-          "weight": "Lightweight",
-          "a": "Merab Dvalishvili",
-          "b": "Kenzo Biyong",
-          "title": false,
-          "segment": "Main card"
-        },
-        {
-          "weight": "Featherweight",
-          "a": "Real Woods",
-          "b": "Vito Arujau",
-          "title": true,
-          "segment": "Main card",
-          "notes": "For the RAF Featherweight Championship."
-        },
-        {
-          "weight": "Light Heavyweight",
-          "a": "Abdulrashid Sadulaev",
-          "b": "Trent Hidlay",
-          "title": false,
-          "segment": "Main card"
-        },
-        {
-          "weight": "Lightweight",
-          "a": "Sean O'Malley",
-          "b": "Marlon Moraes",
-          "title": false,
-          "segment": "Main card"
-        },
-        {
-          "weight": "Lightweight",
-          "a": "Zain Retherford",
-          "b": "Shamil Mamedov",
-          "title": false,
-          "segment": "Main card"
-        },
-        {
-          "weight": "Heavyweight",
-          "a": "Wyatt Hendrickson",
-          "b": "Geno Petriashvili",
-          "title": true,
-          "segment": "Main card",
-          "notes": "For the RAF Heavyweight Championship."
-        },
-        {
-          "weight": "Lightweight",
-          "a": "Jimmie Rivera",
-          "b": "Raul Rosas Jr.",
-          "title": false,
-          "segment": "Main card"
-        },
-        {
-          "weight": "Cruiserweight",
-          "a": "Chris Foca",
-          "b": "Magomed Ramazanov",
-          "title": false,
-          "segment": "Main card"
-        },
-        {
-          "weight": "Welterweight",
-          "a": "David Baev",
-          "b": "Quincy Monday",
-          "title": false,
-          "segment": "Main card"
-        },
-        {
-          "weight": "Catchweight",
-          "a": "Tajmuraz Salkazanov",
-          "b": "Jayden James",
-          "title": false,
-          "segment": "Main card"
-        },
-        {
-          "weight": "Lightweight",
-          "a": "Ridge Lovett",
-          "b": "Jacori Teemer",
-          "title": true,
-          "segment": "Main card",
-          "notes": "For the RAF Lightweight Championship."
-        },
-        {
-          "weight": "Catchweight",
-          "a": "Aljamain Sterling",
-          "b": "Juan Archuleta",
-          "title": false,
-          "segment": "Main card"
-        }
-      ],
-      "source": "https://en.wikipedia.org/wiki/RAF_16"
-    },
     {
       "id": "2026-12-31-super-rizin-6",
       "name": "Super Rizin 6",
@@ -134,9 +16,17 @@
       "approx": true,
       "venue": "Vantelin Dome Nagoya",
       "location": "Nagoya, Japan",
-      "main_event": "Razhabali Shaydullaev vs. Kyoma Akimoto",
+      "main_event": "Luiz Gustavo vs. Mikuru Asakura",
       "title_fight": true,
       "card": [
+        {
+          "weight": "Lightweight",
+          "a": "Luiz Gustavo",
+          "b": "Mikuru Asakura",
+          "title": true,
+          "segment": "Main card (Rizin.tv)",
+          "notes": "For the Rizin Lightweight Championship."
+        },
         {
           "weight": "Featherweight",
           "a": "Razhabali Shaydullaev",
@@ -144,20 +34,6 @@
           "title": true,
           "segment": "Main card (Rizin.tv)",
           "notes": "For the Rizin Featherweight Championship."
-        },
-        {
-          "weight": "Lightweight",
-          "a": "Luiz Gustavo",
-          "b": "Mikuru Asakura",
-          "title": false,
-          "segment": "Main card (Rizin.tv)"
-        },
-        {
-          "weight": "Lightweight",
-          "a": "Shinya Aoki",
-          "b": "Taisei Sakuraba",
-          "title": false,
-          "segment": "Main card (Rizin.tv)"
         },
         {
           "weight": "Bantamweight",
@@ -175,24 +51,9 @@
           "segment": "Main card (Rizin.tv)"
         },
         {
-          "weight": "Women's Super Atomweight",
-          "a": "Saori Oshima",
-          "b": "Natalia Kuziutina",
-          "title": true,
-          "segment": "Main card (Rizin.tv)",
-          "notes": "For the vacant Rizin Women's Super Atomweight Championship."
-        },
-        {
-          "weight": "Featherweight",
-          "a": "Kleber Koike Erbst",
-          "b": "Hyuma Yasui",
-          "title": false,
-          "segment": "Main card (Rizin.tv)"
-        },
-        {
-          "weight": "Flyweight",
-          "a": "Jose Torres",
-          "b": "Enzo Massami Iamazato",
+          "weight": "Lightweight",
+          "a": "Shinya Aoki",
+          "b": "Taisei Sakuraba",
           "title": false,
           "segment": "Main card (Rizin.tv)"
         },
@@ -201,64 +62,101 @@
           "a": "Tsuyoshi Sudario",
           "b": "King Edokpolo",
           "title": true,
-          "segment": "Main card (Rizin.tv)",
+          "segment": "Intermission (Rizin.tv)",
           "notes": "Rizin Japan Heavyweight Grand Prix Final."
+        },
+        {
+          "weight": "Women's Super Atomweight",
+          "a": "Saori Oshima",
+          "b": "Natalia Kuziutina",
+          "title": true,
+          "segment": "Intermission (Rizin.tv)",
+          "notes": "For the vacant Rizin Women's Super Atomweight Championship."
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Kleber Koike Erbst",
+          "b": "Hyuma Yasui",
+          "title": false,
+          "segment": "Intermission (Rizin.tv)"
+        },
+        {
+          "weight": "Featherweight",
+          "a": "Vugar Karamov",
+          "b": "Shunki Mitsui",
+          "title": false,
+          "segment": "Intermission (Rizin.tv)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Jose Torres",
+          "b": "Enzo Massami Iamazato",
+          "title": false,
+          "segment": "Intermission (Rizin.tv)"
         },
         {
           "weight": "Flyweight",
           "a": "Hiroya Kondo",
           "b": "Joe Hiramoto",
           "title": false,
-          "segment": "Main card (Rizin.tv)"
-        },
-        {
-          "weight": "Flyweight",
-          "a": "Kyohei Takagi",
-          "b": "Tatsuki Shinotsuka",
-          "title": false,
-          "segment": "Main card (Rizin.tv)"
-        },
-        {
-          "weight": "Flyweight",
-          "a": "Yutaro Muramoto",
-          "b": "Erson Yamamoto",
-          "title": false,
-          "segment": "Main card (Rizin.tv)"
+          "segment": "Intermission (Rizin.tv)"
         },
         {
           "weight": "Catchweight (130 lb)",
           "a": "Daichi Tomizawa",
           "b": "Ryo Kawabata",
           "title": false,
-          "segment": "Main card (Rizin.tv)"
-        },
-        {
-          "weight": "Bantamweight",
-          "a": "Alan Yamaniha",
-          "b": "Arihito Yamamoto",
-          "title": false,
-          "segment": "Main card (Rizin.tv)"
+          "segment": "Intermission (Rizin.tv)"
         },
         {
           "weight": "Flyweight",
-          "a": "Soru Hamaguchi",
-          "b": "Daisuke Kobayashi",
+          "a": "Yutaro Muramoto",
+          "b": "Erson Yamamoto",
           "title": false,
-          "segment": "Main card (Rizin.tv)"
+          "segment": "Intermission (Rizin.tv)"
         },
         {
-          "weight": "Heavyweight",
-          "a": "Masashi Inada",
-          "b": "Kosuke Kindaichi",
+          "weight": "Flyweight",
+          "a": "Kyohei Takagi",
+          "b": "Tatsuki Shinotsuka",
           "title": false,
-          "segment": "Main card (Rizin.tv)"
+          "segment": "Intermission (Rizin.tv)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Genji Umeno",
+          "b": "Ryotaro Ihara",
+          "title": false,
+          "segment": "Intermission (Rizin.tv)"
         },
         {
           "weight": "Bantamweight",
           "a": "Christian Akira Matsuo",
           "b": "Sora Kaneko",
           "title": false,
-          "segment": "Main card (Rizin.tv)"
+          "segment": "Opening Ceremony: Rizin MMA Special Rules (5min / 2R)",
+          "notes": "Rizin Koshien 2026 Final."
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Souru Hamaguchi",
+          "b": "Daisuke Kobayashi",
+          "title": false,
+          "segment": "Opening Ceremony: Rizin MMA Special Rules (5min / 2R)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Alan Yamaniha",
+          "b": "Arihito Yamamoto",
+          "title": false,
+          "segment": "Opening Ceremony: Rizin MMA Special Rules (5min / 2R)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Masashi Inada",
+          "b": "Kosuke Kindaichi",
+          "title": false,
+          "segment": "Opening Ceremony: Rizin MMA Special Rules (5min / 2R)"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/2026_in_Rizin_Fighting_Federation#Super_Rizin_6",
@@ -282,98 +180,98 @@
           "a": "Yair Rodríguez",
           "b": "Steve Garcia",
           "title": false,
-          "segment": "Fight card (Paramount+)"
+          "segment": "Main card (Paramount+)"
         },
         {
           "weight": "Welterweight",
           "a": "Daniel Rodriguez",
           "b": "Roberto Soldić",
           "title": false,
-          "segment": "Fight card (Paramount+)"
-        },
-        {
-          "weight": "Welterweight",
-          "a": "Geoff Neal",
-          "b": "Chris Curtis",
-          "title": false,
-          "segment": "Fight card (Paramount+)"
+          "segment": "Main card (Paramount+)"
         },
         {
           "weight": "Welterweight",
           "a": "Chidi Njokuani",
           "b": "Ignacio Bahamondes",
           "title": false,
-          "segment": "Fight card (Paramount+)"
+          "segment": "Main card (Paramount+)"
         },
         {
-          "weight": "Heavyweight",
-          "a": "Ryan Spann",
-          "b": "Louie Sutherland",
+          "weight": "Welterweight",
+          "a": "Geoff Neal",
+          "b": "Chris Curtis",
           "title": false,
-          "segment": "Fight card (Paramount+)"
-        },
-        {
-          "weight": "Heavyweight",
-          "a": "Kennedy Nzechukwu",
-          "b": "Elisha Ellison",
-          "title": false,
-          "segment": "Fight card (Paramount+)"
-        },
-        {
-          "weight": "Middleweight",
-          "a": "Gilbert Urbina",
-          "b": "Robert Valentin",
-          "title": false,
-          "segment": "Fight card (Paramount+)"
-        },
-        {
-          "weight": "Flyweight",
-          "a": "Alden Coria",
-          "b": "Michael Aljarouj",
-          "title": false,
-          "segment": "Fight card (Paramount+)"
+          "segment": "Main card (Paramount+)"
         },
         {
           "weight": "Lightweight",
           "a": "Carlos Diego Ferreira",
           "b": "MarQuel Mederos",
           "title": false,
-          "segment": "Fight card (Paramount+)"
+          "segment": "Main card (Paramount+)"
         },
         {
           "weight": "Lightweight",
           "a": "Magomed Zaynukov",
           "b": "Piero Guaylupo",
           "title": false,
-          "segment": "Fight card (Paramount+)"
-        },
-        {
-          "weight": "Bantamweight",
-          "a": "John Garza",
-          "b": "Toshiomi Kazama",
-          "title": false,
-          "segment": "Fight card (Paramount+)"
+          "segment": "Main card (Paramount+)"
         },
         {
           "weight": "Heavyweight",
           "a": "Steven Asplund",
           "b": "Gökhan Saricam",
           "title": false,
-          "segment": "Fight card (Paramount+)"
+          "segment": "Preliminary card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Gilbert Urbina",
+          "b": "Robert Valentin",
+          "title": false,
+          "segment": "Preliminary card (Paramount+)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Ryan Spann",
+          "b": "Louie Sutherland",
+          "title": false,
+          "segment": "Preliminary card (Paramount+)"
+        },
+        {
+          "weight": "Flyweight",
+          "a": "Alden Coria",
+          "b": "Michael Aljarouj",
+          "title": false,
+          "segment": "Preliminary card (Paramount+)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Kennedy Nzechukwu",
+          "b": "Elisha Ellison",
+          "title": false,
+          "segment": "Preliminary card (Paramount+)"
         },
         {
           "weight": "Women's Strawweight",
           "a": "Sam Hughes",
           "b": "Karolina Kowalkiewicz",
           "title": false,
-          "segment": "Fight card (Paramount+)"
+          "segment": "Preliminary card (Paramount+)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "John Garza",
+          "b": "Toshiomi Kazama",
+          "title": false,
+          "segment": "Preliminary card (Paramount+)"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodríguez_vs._Garcia"
     },
     {
-      "id": "2027-01-23-ufc-fight-night-bonfim-vs-brady",
-      "name": "UFC Fight Night: Bonfim vs. Brady",
+      "id": "2027-01-23-ufc-fight-night-brady-vs-bonfim",
+      "name": "UFC Fight Night: Brady vs. Bonfim",
       "promotion": "UFC",
       "date": "2027-01-23",
       "prelims_utc": "2027-01-23T22:00:00Z",
@@ -381,13 +279,13 @@
       "approx": true,
       "venue": "Meta Apex",
       "location": "Las Vegas, Nevada, U.S.",
-      "main_event": "Gabriel Bonfim vs. Sean Brady",
+      "main_event": "Sean Brady vs. Gabriel Bonfim",
       "title_fight": false,
       "card": [
         {
           "weight": "Welterweight",
-          "a": "Gabriel Bonfim",
-          "b": "Sean Brady",
+          "a": "Sean Brady",
+          "b": "Gabriel Bonfim",
           "title": false,
           "segment": "Fight card (Paramount+)"
         },
@@ -416,6 +314,13 @@
           "weight": "Featherweight",
           "a": "Yadier del Valle",
           "b": "Ezra Elliott",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Light Heavyweight",
+          "a": "Damian Piwowarczyk",
+          "b": "Felipe Franco",
           "title": false,
           "segment": "Fight card (Paramount+)"
         },
@@ -455,11 +360,11 @@
           "segment": "Fight card (Paramount+)"
         }
       ],
-      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Brady_vs._Bonfim"
     },
     {
-      "id": "2027-01-23-bkfsea-bruise-cruise-stewart-vs-duran",
-      "name": "BKFSea Bruise Cruise: Stewart vs. Duran",
+      "id": "2027-01-23-bkfc-98-at-sea-stewart-vs-duran",
+      "name": "BKFC 98 at Sea: Stewart vs. Duran",
       "promotion": "BKFC",
       "date": "2027-01-23",
       "prelims_utc": "2027-01-24T00:00:00Z",
@@ -516,11 +421,11 @@
         {
           "weight": "Lightweight 70 kg",
           "a": "Cole Ferrell",
-          "b": "Amos Collins",
+          "b": "Robert Armas",
           "title": false
         }
       ],
-      "source": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFSea_Bruise_Cruise:_Stewart_vs._Duran"
+      "source": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_98_at_Sea:_Stewart_vs._Duran"
     },
     {
       "id": "2027-01-23-raf-17-tsarukyan-vs-cejudo",
@@ -546,6 +451,13 @@
           "weight": "Cruiserweight",
           "a": "Parker Keckeisen",
           "b": "Levi Haines",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Thomas Gilman",
+          "b": "Zelimkhan Abakarov",
           "title": false,
           "segment": "Main card"
         },
@@ -587,9 +499,16 @@
           "segment": "Main card"
         },
         {
-          "weight": "Light Heavyweight",
+          "weight": "Lightweight",
           "a": "Umar Nurmagomedov",
           "b": "Farid Basharat",
+          "title": false,
+          "segment": "Main card"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Austin O'Connor",
+          "b": "Pat Lugo",
           "title": false,
           "segment": "Main card"
         }
@@ -743,6 +662,12 @@
           "a": "Caleb Joseph Avila",
           "b": "James Delsid",
           "title": false
+        },
+        {
+          "weight": "Lightweight 70 kg",
+          "a": "Caden Williams",
+          "b": "Daniel Rivera",
+          "title": false
         }
       ],
       "source": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_Fight_Night_Palm_Desert:_Kurdanov_vs._Peralta"
@@ -771,6 +696,27 @@
           "weight": "Light Heavyweight",
           "a": "Bogdan Guskov",
           "b": "Robert Whittaker",
+          "title": false,
+          "segment": "Main card (Paramount+)"
+        },
+        {
+          "weight": "Light Heavyweight",
+          "a": "Modestas Bukauskas",
+          "b": "Jimmy Crute",
+          "title": false,
+          "segment": "Main card (Paramount+)"
+        },
+        {
+          "weight": "Women's Bantamweight",
+          "a": "Nina Nikolija Milošević",
+          "b": "Josiane Nunes",
+          "title": false,
+          "segment": "Main card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Ben Johnston",
+          "b": "Preston LaGrange",
           "title": false,
           "segment": "Main card (Paramount+)"
         },
@@ -826,6 +772,13 @@
           "segment": "Fight card (Paramount+)"
         },
         {
+          "weight": "Women's Flyweight",
+          "a": "Manon Fiorot",
+          "b": "Wang Cong",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
           "weight": "Heavyweight",
           "a": "Jovan Leka",
           "b": "Thomas Petersen",
@@ -857,13 +810,6 @@
           "weight": "Middleweight",
           "a": "Cezary Oleksiejczuk",
           "b": "Ryan Loder",
-          "title": false,
-          "segment": "Fight card (Paramount+)"
-        },
-        {
-          "weight": "Women's Flyweight",
-          "a": "Miranda Maverick",
-          "b": "Eduarda Moura",
           "title": false,
           "segment": "Fight card (Paramount+)"
         }
@@ -964,6 +910,42 @@
           "a": "Benjamin Lowe",
           "b": "Harry Bray",
           "title": false
+        },
+        {
+          "weight": "Featherweight 66 kg",
+          "a": "Kieran Bevan",
+          "b": "Sam Blakesley",
+          "title": false
+        },
+        {
+          "weight": "Bantamweight 61 kg",
+          "a": "Hanan Nawaz",
+          "b": "Garon Singh",
+          "title": false
+        },
+        {
+          "weight": "W.Flyweight 57 kg",
+          "a": "Sally McDonald",
+          "b": "Dani Lee Ashfield",
+          "title": false
+        },
+        {
+          "weight": "Light Heavyweight 84 kg",
+          "a": "Taz Vaznys",
+          "b": "Patryk Fornalski",
+          "title": false
+        },
+        {
+          "weight": "Middleweight 79 kg",
+          "a": "Joe Lister",
+          "b": "Dylan Fail",
+          "title": false
+        },
+        {
+          "weight": "Lightweight 70 kg",
+          "a": "Stevie Devenport",
+          "b": "Cory Hardy",
+          "title": false
         }
       ],
       "source": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_99_Sheffield:_Bonner_vs._Franco"
@@ -993,6 +975,69 @@
           "weight": "Welterweight",
           "a": "Jorge Masvidal",
           "b": "Mike Perry",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Caio Borralho",
+          "b": "Gregory Rodrigues",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Heavyweight",
+          "a": "Anthony Wint",
+          "b": "Allen Frye Jr.",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Bantamweight",
+          "a": "Charles Jourdain",
+          "b": "Rob Font",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Women's Flyweight",
+          "a": "Maycee Barber",
+          "b": "Carli Judice",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Ryan Gandra",
+          "b": "Brunno Ferreira",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Women's Strawweight",
+          "a": "Jéssica Andrade",
+          "b": "Valesca Machado",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Middleweight",
+          "a": "Luis Hernandez",
+          "b": "Mickey Gall",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Billy Quarantillo",
+          "b": "Adam Livingston",
+          "title": false,
+          "segment": "Fight card (Paramount+)"
+        },
+        {
+          "weight": "Lightweight",
+          "a": "Mike Davis",
+          "b": "Richie Miranda",
           "title": false,
           "segment": "Fight card (Paramount+)"
         }
@@ -1053,8 +1098,38 @@
       "source": "https://en.wikipedia.org/wiki/List_of_UFC_events"
     },
     {
-      "id": "2027-03-28-ufc-fight-night-302",
+      "id": "2027-03-13-ufc-338",
+      "name": "UFC 338",
+      "promotion": "UFC",
+      "date": "2027-03-13",
+      "prelims_utc": "2027-03-13T22:00:00Z",
+      "main_card_utc": "2027-03-14T02:00:00Z",
+      "approx": true,
+      "venue": "Honda Center",
+      "location": "Anaheim, California, U.S.",
+      "main_event": null,
+      "title_fight": false,
+      "card": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_UFC_events"
+    },
+    {
+      "id": "2027-03-20-ufc-fight-night-302",
       "name": "UFC Fight Night 302",
+      "promotion": "UFC",
+      "date": "2027-03-20",
+      "prelims_utc": "2027-03-20T17:00:00Z",
+      "main_card_utc": "2027-03-20T20:00:00Z",
+      "approx": true,
+      "venue": "The O2 Arena",
+      "location": "London, England",
+      "main_event": null,
+      "title_fight": false,
+      "card": [],
+      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night_302"
+    },
+    {
+      "id": "2027-03-28-ufc-fight-night-303",
+      "name": "UFC Fight Night 303",
       "promotion": "UFC",
       "date": "2027-03-28",
       "prelims_utc": "2027-03-28T10:00:00Z",
@@ -1065,7 +1140,7 @@
       "main_event": null,
       "title_fight": false,
       "card": [],
-      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night_302"
+      "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night_303"
     }
   ]
 }
