@@ -66,7 +66,7 @@ def load_events():
 
 
 def load_subscriptions():
-    subs = []
+    subs, bad = [], 0
     for line in os.environ.get("PUSH_SUBSCRIPTIONS", "").splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
@@ -80,8 +80,9 @@ def load_subscriptions():
             assert sub["endpoint"] and sub["keys"]["p256dh"] and sub["keys"]["auth"]
             subs.append(sub)
         except Exception:
+            bad += 1
             print("WARNING: skipped a subscription line that isn't a valid code")
-    return subs
+    return subs, bad
 
 
 def short_label(e):
@@ -140,11 +141,13 @@ def due_alerts(events, sent, now):
 
 
 def send(subs, payload, private_key):
-    """Send to every subscription. Returns True if the alert counts as delivered."""
+    """Send to every subscription. Returns (delivered, problems): delivered is
+    True if the alert shouldn't be retried; problems lists phones that missed it."""
     from pywebpush import WebPushException, webpush
 
     ok = gone = 0
-    for sub in subs:
+    problems = []
+    for n, sub in enumerate(subs, 1):
         host = sub["endpoint"].split("/")[2]
         try:
             webpush(
@@ -161,11 +164,23 @@ def send(subs, payload, private_key):
             code = err.response.status_code if err.response is not None else None
             if code in (404, 410):
                 gone += 1
+                problems.append("code %d in PUSH_SUBSCRIPTIONS has expired (%s): that phone needs a new code" % (n, code))
                 print("  subscription on %s expired (%s); remove its code from PUSH_SUBSCRIPTIONS" % (host, code))
             else:
+                problems.append("push to code %d failed (%s)" % (n, code))
                 print("  FAILED on %s: %s %s" % (host, code, (err.response.text[:200] if err.response is not None else err)))
+        except Exception as err:  # network trouble etc.: don't let one phone stop the others
+            problems.append("push to code %d failed (%s)" % (n, type(err).__name__))
+            print("  FAILED on %s: %s" % (host, type(err).__name__))
     # Retry next run only if every live subscription failed for a temporary reason.
-    return ok > 0 or gone == len(subs)
+    return ok > 0 or gone == len(subs), problems
+
+
+def report(problems):
+    """Turn the run red so GitHub emails the owner; the workflow still commits sent.json."""
+    for p in dict.fromkeys(problems):
+        print("::error::%s" % p)
+    sys.exit(1 if problems else 0)
 
 
 def main():
@@ -176,31 +191,41 @@ def main():
     args = ap.parse_args()
 
     now = parse_utc(args.now) if args.now else datetime.now(timezone.utc)
-    subs = load_subscriptions()
+    subs, bad = load_subscriptions()
     key = os.environ.get("VAPID_PRIVATE_KEY", "").strip()
     print("%s UTC, %d subscription(s)" % (now.strftime("%Y-%m-%d %H:%M"), len(subs)))
 
     if args.test:
         if not (subs and key):
             sys.exit("Need VAPID_PRIVATE_KEY and PUSH_SUBSCRIPTIONS to send a test.")
-        ok = send(subs, {"title": "Fight Alerts test", "body": "Alerts work on this phone ✓", "tag": "test", "url": APP_URL}, key)
-        sys.exit(0 if ok else "Test push failed.")
+        _, problems = send(subs, {"title": "Fight Alerts test", "body": "Alerts work on this phone ✓", "tag": "test", "url": APP_URL}, key)
+        report(problems)
 
     state = load_json(SENT_FILE, {"sent": {}})
     sent = state["sent"]
     due = due_alerts(load_events(), sent, now)
     if not due:
         print("Nothing due.")
+    problems = []
     for k, e, kind in due:
         payload = message(e, kind, now)
         print("DUE %s -> %s | %s" % (k, payload["title"], payload["body"]))
         if args.dry_run:
             continue
         if not (subs and key):
-            print("  no subscriptions or key yet; skipping (not marked sent)")
-            continue
-        if send(subs, payload, key):
-            sent[k] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+            print("  no subscriptions or key; skipping (not marked sent)")
+            delivered, missed = False, ["no phone codes or VAPID key: nobody is getting alerts"]
+        else:
+            delivered, missed = send(subs, payload, key)
+            if bad:
+                missed.append("%d line(s) in PUSH_SUBSCRIPTIONS are not valid codes" % bad)
+        stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        if delivered:
+            sent[k] = stamp
+        # An undelivered alert is retried every run; go red (one email) only the first time.
+        if missed and k + "|problem" not in sent:
+            problems += missed
+            sent[k + "|problem"] = stamp
 
     # Forget alerts for long-past cards so the file stays small.
     cutoff = now - timedelta(days=KEEP_SENT_DAYS)
@@ -211,6 +236,7 @@ def main():
         with open(SENT_FILE, "w") as f:
             json.dump({"sent": dict(sorted(sent.items()))}, f, indent=1)
             f.write("\n")
+        report(problems)
 
 
 if __name__ == "__main__":

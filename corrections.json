@@ -1,0 +1,19 @@
+{
+ "_note": "Hand-kept fixes for cards Wikipedia gets wrong or leaves out, applied by fetch.py. Times are ET. 'wrong_date' is the bad Wikipedia date being replaced: if Wikipedia later shows any other date (fixed or postponed), Wikipedia wins. Times apply only on 'date'. 'add' is used only while Wikipedia has no such card. Delete an entry once its card is over.",
+ "checked": "2026-12-26",
+ "corrections": [
+  {"promotion": "BKFC", "name_starts": "BKFC 98", "date": "2027-01-23", "start_et": "21:00", "main_et": "23:00",
+   "source": "https://www.bkfc.com/events (start 9 PM; main card estimated +2 h)"},
+  {"promotion": "UFC", "name_starts": "UFC 336", "date": "2027-01-30", "start_et": "16:00", "main_et": "20:00",
+   "source": "https://www.ufc.com/event/ufc-336 (early prelims 4 PM, prelims 6 PM, main card 8 PM)"},
+  {"promotion": "BKFC", "name_starts": "BKFC 99", "wrong_date": "2027-02-14", "date": "2027-02-13", "start_et": "15:00", "main_et": "17:00",
+   "source": "https://www.bkfc.com/events/bkfc-99-sheffield-bonner-vs-franco (start 3 PM; main card estimated +2 h)"},
+  {"promotion": "UFC", "name_starts": "UFC 337", "date": "2027-02-20", "main_et": "20:00",
+   "source": "https://www.ufc.com/event/ufc-337 (main card 8 PM; early prelims not posted yet, so the start stays the typical 5 PM)"},
+  {"promotion": "BKFC", "name_starts": "BKFC KnuckleMania VII", "wrong_date": "2027-02-28", "date": "2027-02-27", "start_et": "19:00", "main_et": "21:00",
+   "source": "https://www.bkfc.com/events (start 7 PM; main card estimated +2 h)"},
+  {"promotion": "BKFC", "name_starts": "BKFC 100", "date": "2027-03-20", "start_et": "19:00", "main_et": "21:00",
+   "add": {"name": "BKFC 100", "venue": "Xfinity Mobile Arena", "location": "Philadelphia, Pennsylvania", "source": null},
+   "source": "https://www.bkfc.com/events (start 7 PM; main card estimated +2 h)"}
+ ]
+}

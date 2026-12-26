@@ -38,6 +38,7 @@ USER_AGENT = ("fight-alerts/0.1 (personal fight-schedule app; "
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.path.join(HERE, ".cache")
 OUT = os.path.join(HERE, "events.json")
+CORRECTIONS = os.path.join(HERE, "corrections.json")
 
 UTC = dt.timezone.utc
 ET = "America/New_York"
@@ -541,6 +542,35 @@ def event_page_details(text):
 
 
 # ---------------------------------------------------------------------------
+# Hand-kept corrections (see the _note in corrections.json)
+# ---------------------------------------------------------------------------
+def load_corrections():
+    try:
+        with open(CORRECTIONS) as f:
+            return json.load(f)["corrections"]
+    except FileNotFoundError:
+        return []
+
+
+def apply_corrections(events, corrections):
+    """Fix dates, note exact ET times, and add missing cards, in place."""
+    for c in corrections:
+        good = dt.date.fromisoformat(c["date"])
+        prefix = re.compile(re.escape(c["name_starts"]) + r"(?!\w)", re.I)
+        hits = [e for e in events
+                if e["promotion"] == c["promotion"] and prefix.match(e["name"])]
+        if not hits and c.get("add"):
+            hits = [dict(c["add"], promotion=c["promotion"], date=good, card=[])]
+            events.extend(hits)
+        for e in hits:
+            if e["date"].isoformat() == c.get("wrong_date"):
+                e["date"] = good
+                e["date_corrected"] = True
+            if e["date"] == good:
+                e["times_et"] = (c.get("start_et"), c.get("main_et"))
+
+
+# ---------------------------------------------------------------------------
 def build(use_cache=False, now=None):
     now = now or dt.datetime.now(UTC)
     year = now.year
@@ -577,12 +607,19 @@ def build(use_cache=False, now=None):
         if not found:
             warnings.append("%s: no events parsed (page layout changed?)" % promo)
 
+    apply_corrections(events, load_corrections())
+
     # Add start times, then keep only events that haven't finished yet.
     upcoming = []
     for e in events:
         zone, pre, main, off = time_rule(e["promotion"], e["name"], e["location"])
         e["prelims_utc"] = to_utc(e["date"], zone, pre, off)
         e["main_card_utc"] = to_utc(e["date"], zone, main, off)
+        start_et, main_et = e.pop("times_et", (None, None))
+        if start_et:
+            e["prelims_utc"] = to_utc(e["date"], ET, start_et)
+        if main_et:
+            e["main_card_utc"] = to_utc(e["date"], ET, main_et)
         # "Today or later": keep until ~8 h after prelims start.
         if e["prelims_utc"] + dt.timedelta(hours=8) >= now:
             upcoming.append(e)
@@ -600,7 +637,7 @@ def build(use_cache=False, now=None):
             if box.get("name") and strip(box["name"]) != e["name"]:
                 e["full_name"] = strip(box["name"])
             bd = parse_date(box.get("date", ""))
-            if bd and bd != e["date"]:
+            if bd and bd != e["date"] and not e.get("date_corrected"):
                 warnings.append("%s: list says %s, event page says %s"
                                 % (e["name"], e["date"], bd))
         e.setdefault("card", [])

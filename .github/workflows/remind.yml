@@ -41,7 +41,7 @@ jobs:
         run: python3 remind.py ${{ inputs.test && '--test' || '' }}
 
       - name: Commit sent.json if it changed
-        if: ${{ !inputs.test }}
+        if: ${{ !cancelled() && !inputs.test }}   # also after a red send step, so nothing goes out twice
         run: |
           git add -N sent.json
           if git diff --quiet -- sent.json; then
